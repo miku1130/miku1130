@@ -1,0 +1,33 @@
+name: Generate Miku Snake
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+jobs:
+  generate:
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Generate Miku-themed contribution snake
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/miku-snake.svg?color_snake=#39c5bb&color_dots=#ebedf0,#b2f0ea,#72e0d7,#39c5bb,#1fa39a
+            dist/miku-snake-dark.svg?color_snake=#39c5bb&color_dots=#161b22,#0e4447,#177e80,#26b1aa,#39c5bb
+
+      - name: Push snake SVGs to output branch
+        uses: crazy-max/ghaction-github-pages@v3.1.0
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
