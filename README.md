@@ -21,20 +21,45 @@
 
 ### 🎵 About Me
 
-- 🎧 **柠檬酱277 (`miku1130`)** — 全栈开发者，专注 **桌面客户端、AI Agent 工具链与浏览器自动化**
-- 🛠️ 从需求、界面到打包分发独立交付：Electron / Wails 桌面应用、MCP Server、Chrome 扩展与油猴脚本
-- 🌱 持续参与开源：维护多个获得社区 Star 的工具，并向上游项目提交、合并 PR
-- 🥬 主题色：**`#39C5BB` 葱绿** × **`#FF4D8D` 耳机洋红** · *39! (Thank you!)*
+**全栈开发者 · AI Agent 重度用户 · 初音未来控**
+
+- 🎧 我是 **柠檬酱277**（`miku1130`），主要写 **桌面客户端、AI Agent 工具链和浏览器自动化**。
+- 🛠️ 维护 **study-desk**、**ldxp-merchant-toolkit**、**wps-editor-mcp** 等开源工具，喜欢做开箱即用的效率软件。
+- 🌱 也给上游项目提 PR，已合并进 **GetSayAll/remote-mic-app-windows** 和 **xerj-org/xerj**。
+- 🥬 兴趣：初音未来、写小工具、把重复劳动交给脚本。主题色 `#39C5BB` × `#FF4D8D`，*39!*
+
+---
+
+### 🤖 Code Agents
+
+我很擅长 vibe coding，也会给 AI 造工具。
+
+日常 Code Agent 栈：**Claude Code**、**Codex**、**Cursor**、**Windsurf** 和 **GitHub Copilot**；给它们写过 MCP Server（wps-editor-mcp）和 Agent Skill（nimblehand、codex-image-compress）。
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Claude%20Code-0D1117?style=for-the-badge&logo=claude&logoColor=FF4D8D" alt="Claude Code"/>
+  <img src="https://img.shields.io/badge/Codex-0D1117?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyNCAyNCc%2BPHJlY3QgeD0nMicgeT0nNCcgd2lkdGg9JzIwJyBoZWlnaHQ9JzE2JyByeD0nMycgZmlsbD0nbm9uZScgc3Ryb2tlPScjMzlDNUJCJyBzdHJva2Utd2lkdGg9JzInLz48cGF0aCBkPSdNNyAxMGwzIDItMyAyTTEyIDE1aDUnIGZpbGw9J25vbmUnIHN0cm9rZT0nIzM5QzVCQicgc3Ryb2tlLXdpZHRoPScyJyBzdHJva2UtbGluZWNhcD0ncm91bmQnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnLz48L3N2Zz4%3D" alt="Codex"/>
+  <img src="https://img.shields.io/badge/Cursor-0D1117?style=for-the-badge&logo=cursor&logoColor=39C5BB" alt="Cursor"/>
+  <img src="https://img.shields.io/badge/Windsurf-0D1117?style=for-the-badge&logo=windsurf&logoColor=39C5BB" alt="Windsurf"/>
+  <img src="https://img.shields.io/badge/GitHub%20Copilot-0D1117?style=for-the-badge&logo=githubcopilot&logoColor=39C5BB" alt="GitHub Copilot"/>
+</p>
 
 ---
 
 ### 🧬 Capabilities
+
+我习惯把一个想法从界面、客户端一路做到打包分发，下面每一项都能在仓库里找到出处。
 
 <img src="./assets/capabilities.svg" alt="能力图谱：桌面客户端、前端工程、AI Agent 与 MCP、浏览器与自动化、后端与网络、工程化与开源" width="100%" />
 
 ---
 
 ### 🎹 Tech Stack
+
+我用过的语言和工具比较杂，但有主次。
+
+核心语言：**TypeScript**、**Python** 和 **Go**，需要时用 Rust、C 与 PowerShell。<br/>
+常用框架与工具：Vue 3、Electron、Wails、Vite、Node.js 和 GitHub Actions。
 
 <div align="center">
 
@@ -59,6 +84,8 @@
 
 ### ✨ Featured Projects
 
+这几个是用的人最多的作品。
+
 | Project | Description | Stack | Stars |
 | :--- | :--- | :--- | :--- |
 | [**study-desk**](https://github.com/miku1130/study-desk) | 学习一体化桌面工作台：倒数日、番茄钟、课程表、备忘录、书架 | Electron · Vue 3 · Pinia | ![Stars](https://img.shields.io/github/stars/miku1130/study-desk?style=flat-square&color=FF4D8D&labelColor=0D1117) |
@@ -72,6 +99,8 @@
 
 ### 🌱 Open Source Contributions
 
+用别人的项目顺手发现问题，我也乐意把改进提回上游。
+
 | Upstream | Pull Request | Status |
 | :--- | :--- | :--- |
 | [GetSayAll/remote-mic-app-windows](https://github.com/GetSayAll/remote-mic-app-windows) | [#465 · 音量键支持方向长按（←/→）](https://github.com/GetSayAll/remote-mic-app-windows/pull/465) | ![Merged](https://img.shields.io/badge/merged-8250DF?style=flat-square&logo=github&logoColor=white) |
@@ -80,6 +109,8 @@
 ---
 
 ### 🤝 软件定制合作
+
+有想做的小工具或自动化需求，可以来群里聊聊。
 
 <a href="https://qm.qq.com/q/ooM4vJfKV2">
   <img src="./assets/cooperation.svg" alt="软件定制与合作开发 · 点击加入 AI编程开源技术交流群（QQ 1076144676）" width="100%" />
